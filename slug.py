@@ -1,7 +1,9 @@
 import re
 
 
-def slugify(text):
+def slugify(
+    text,
+):
     """Turn a title into a URL slug: lower case, words joined by single dashes."""
     text = text.strip().lower()
     return re.sub(r"[^a-z0-9]+", "-", text)
