@@ -9,3 +9,7 @@ def test_slugify_words():
 def test_shorten():
     assert shorten("abc", 5) == "abc"
     assert shorten("abcdefgh", 6) == "abc..."
+
+
+def test_slugify_punctuation():
+    assert slugify("Hello, World!") == "hello-world"
