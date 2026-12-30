@@ -11,4 +11,4 @@ def shorten(text, limit):
     """Cut text to limit characters, adding ... when it was cut."""
     if len(text) <= limit:
         return text
-    return text[: limit - 3] + "..."
+    return text[:limit - 3] + "..."
